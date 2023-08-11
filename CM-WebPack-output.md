@@ -1,6 +1,8 @@
 ## Build directory structure
 
-`/target/*`
+- `/target`
+  - `/resources`
+  - `/themes`
 
 ### Resources
 
